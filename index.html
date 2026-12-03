@@ -190,6 +190,13 @@
             text-align: justify;
         }
 
+        /* Hide elements on mobile screens */
+        @media (max-width: 768px) {
+            .hide-on-mobile {
+                display: none;
+            }
+        }
+
     </style>
 </head>
 <body>
@@ -223,7 +230,7 @@
         </div>
     </div>
 
-    <h3>Publications <small>(authors listed in alphabetical order unless stated otherwise)</small> <a href="https://scholar.google.com/citations?hl=fr&user=WCa48vcAAAAJ&view_op=list_works" target="_blank">(Google Scholar)</a></h3>
+    <h3>Publications <small class="hide-on-mobile">(authors listed in alphabetical order unless stated otherwise)</small> <a href="https://scholar.google.com/citations?hl=fr&user=WCa48vcAAAAJ&view_op=list_works" target="_blank">(Google Scholar)</a></h3>
     <ul class="pub-list">
 
         <li>
